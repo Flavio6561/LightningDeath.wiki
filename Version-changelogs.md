@@ -3,7 +3,7 @@
 - Version 1.0.0:  
 > Initial version  
 
-- Version 1.0.1:  (not currenly released)
+- Version 1.0.1:  (only modrinth released)
 > Changed commands syntax:  
 > From:  
 > /ld SetLightningCount <value (0,20)>  
