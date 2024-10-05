@@ -11,5 +11,9 @@
 > To:  
 > /ld LightningCount <0... 20>  
 > /ld IncludePlayer <true, false)>  
+  
 > Changed code imports: reduces lines  
+  
 > Changed code for variable change (ignoreSelf > includePlayer)  
+  
+> Changed config file name (LightningDeath.json)
