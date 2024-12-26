@@ -26,3 +26,4 @@
 - Version 1.1.0:
 > - Fixed / added more precision for lightning bolt spawning. Now bolts will spawn with decimal point precision
 > - Removed the logging feature
+> - Minor fixes to README, modified to match logging feature removal
