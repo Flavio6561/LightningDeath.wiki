@@ -32,4 +32,7 @@
 > - Removed all ModMenu support
 > - Changed and re-made README
 > - Added frame-precise lightning bolt spawning (before was only every tick)
-> - Removed the ability to change lightning count -> now with commands you can toggle the whole mod or toggle the 'IncludePlayer' option
+> - Removed the ability to change lightning count -> now with commands you can toggle the whole mod or toggle the `IncludePlayer` option
+
+- Version <=1.21.1 2.0.0:
+> - Ported version 2.0.0 to 1.21 and 1.21.1; Only change is the `EntityType.LIGHTNING_BOLT.create()` method parameters
