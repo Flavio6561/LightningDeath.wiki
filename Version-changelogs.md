@@ -36,3 +36,7 @@
 
 - Version <=1.21.1 2.0.0:
 > - Ported version 2.0.0 to 1.21 and 1.21.1; Only change is the `EntityType.LIGHTNING_BOLT.create()` method parameters
+
+- Version 2.0.1:
+> - Added stability by removing the possibility of having a `ConcurrentModificationException` under some scenarios
+> - From now on versions will be released only for >=1.21.2
