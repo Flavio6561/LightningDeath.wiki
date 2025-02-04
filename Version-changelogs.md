@@ -40,3 +40,8 @@
 - Version 2.0.1:
 > - Added stability by removing the possibility of having a `ConcurrentModificationException` under some scenarios
 > - From now on versions will be released only for >=1.21.2
+
+- Version 2.0.2:
+> - Modified README
+> - Added latest build versions
+> - Fixed / added links in ModMenu page
