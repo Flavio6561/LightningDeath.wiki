@@ -45,3 +45,9 @@
 > - Modified README
 > - Added latest build versions
 > - Fixed / added links in ModMenu page
+
+- Version 2.1.0:
+> - Modified README
+> - Added latest build versions
+> - Removed config and commands, now the mod has only the "main feature"
+> - Support for 1.21 and 1.21.1
