@@ -51,3 +51,5 @@
 > - Added latest build versions
 > - Removed config and commands, now the mod has only the "main feature"
 > - Now support for 1.20-1.20.4 and 1.21-1.21.8
+1.21.9:
+> - Added support for 1.21.9. 1.21.2-1.21.8 range is closed.
