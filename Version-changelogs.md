@@ -50,4 +50,4 @@
 > - Modified README
 > - Added latest build versions
 > - Removed config and commands, now the mod has only the "main feature"
-> - Now support for 1.20-1.20.4 and 1.21.x
+> - Now support for 1.20-1.20.4 and 1.21.x | 22/06: added 26.1.x and 26.2 support
